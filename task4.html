@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOW input value</title>
+</head>
+<body>
+    <input type="text" name="" class="inputbox">
+    <button class="btn">Click Here</button>
+    <p class="result"></p>
+</body>
+<script>
+    let input =document.querySelector(".inputbox")
+    let button =document.querySelector(".btn")
+    let para = document.querySelector(".result")
+    button.addEventListener("click",showinputtext)
+    
+    function showinputtext(){
+        if(input.value===""){
+        alert("please enter something")
+        // input.focus()
+    }
+    else{
+        para.innerText +=input.value+ " \n" 
+        input.value=""
+        
+    }
+       
+    }
+</script>
+</html>

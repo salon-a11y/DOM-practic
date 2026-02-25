@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter</title>
+</head>
+<body>
+    <button class="btn1">+</button>
+    <!-- <button class="counter">0</button> -->
+     <span class="counter">0</span>
+    <button class="btn2">-</button>
+    <button class="resetbtn">Reset</button>
+</body>
+<script>
+
+    // Way 1
+let button1 =document.querySelector(".btn1")
+let button2 =document.querySelector(".btn2")
+let inc =document.querySelector(".counter")
+let reset = document.querySelector(".resetbtn")
+  let count = 0;
+// button1.addEventListener("click",increment)
+// button2.addEventListener("click",decrement)
+// reset.addEventListener("click",resetcount)
+
+// function increment(){
+//     count++
+// inc.innerText=count;
+// }
+// function decrement(){
+//     count--
+//     inc.innerText=count;
+// }
+// function resetcount(){
+//     count=0
+//     inc.innerText=count;
+// }
+
+// Way 2
+
+button1.addEventListener("click", () => updateCount(1))
+button2.addEventListener("click", () => updateCount(-1))
+reset.addEventListener("click", resetCount)
+
+function updateCount(value){
+    if(count === 0 && value === -1) return; 
+    count += value;
+    inc.innerText = count;
+}
+
+function resetCount(){
+    count = 0;
+    inc.innerText = count;
+}
+
+// </script>
+</html>
